@@ -25,7 +25,7 @@
   ],
     "preferGlobal": true,
   "dependencies" : {
-    "shelljs"   : "0.1.2",
+    "shelljs"   : "0.8.5",
     "commander" : "0.6.1",
     "github" : "0.1.8",
     "ansi": "0.1.2"
